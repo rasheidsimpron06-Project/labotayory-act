@@ -34,3 +34,7 @@ function calculateQuotient(num1, num2) {
   }
   return num1 / num2;
 }
+
+function calculateSquare(num) {
+  return num ** 2;
+}
